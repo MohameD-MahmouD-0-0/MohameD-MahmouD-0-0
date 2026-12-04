@@ -1,20 +1,47 @@
-# Hi, I'm Mohamed Mahmoud
+# Mohamed Mahmoud
 
-Junior Flutter developer. Computer Science graduate, Assiut University (2024). Flutter intern at Ideaspace (Feb to May 2026).
+**Junior Flutter Developer** | Assiut, Egypt | Open to junior Flutter roles (remote or onsite)
 
-## What I work with
+I build mobile apps with Flutter and Dart. I like clean, layered code: Clean Architecture, BLoC/Cubit for state, and Firebase or REST APIs for data.
 
-Dart, Flutter, BLoC/Cubit, Riverpod, Firebase (Auth, Firestore), REST APIs (Dio, Retrofit), Clean Architecture.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Mahmoud-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-mahmoud-8183a9252)
 
-## Selected projects
+## Tech stack
 
-- [Masrofy](https://github.com/MohameD-MahmouD-0-0/masrofy): personal finance app (Firebase, BLoC, Riverpod, PDF export)
-- [Doctor App](https://github.com/MohameD-MahmouD-0-0/doctor_App): appointments app (BLoC, Dio/Retrofit, localization)
-- [E-commerce](https://github.com/MohameD-MahmouD-0-0/e-commerce): shopping app (BLoC, REST)
-- [Movie App](https://github.com/MohameD-MahmouD-0-0/movie1): movies app (Firebase, Hive, BLoC)
-- [Islamy](https://github.com/MohameD-MahmouD-0-0/Islamy): Islamic mobile app (Provider, audio)
-- [News App](https://github.com/MohameD-MahmouD-0-0/News_App): news app (Provider, REST)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+
+- **Language and framework:** Dart, Flutter
+- **State management:** BLoC / Cubit, Riverpod, Provider
+- **Backend and data:** Firebase (Auth, Cloud Firestore), REST APIs (Dio, Retrofit, http), Hive, shared_preferences
+- **Architecture:** Clean Architecture
+- **Other:** get_it (dependency injection), freezed and json_serializable, easy_localization
+
+## Experience
+
+**Flutter Intern, Ideaspace** (Feb 2026 to May 2026)
+
+**Freelance developer:** Ultra, a warehouse-management app (private client project)
+
+## Education
+
+**B.Sc. in Computer Science, Assiut University** (graduated 2024)
+
+## Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| Ultra | Warehouse-management app (freelance, private client project, no public repo) | Details private |
+| [E-commerce](https://github.com/MohameD-MahmouD-0-0/e-commerce) | E-commerce mobile app | Flutter, BLoC, REST (http), dartz, connectivity_plus |
+| [Doctor App](https://github.com/MohameD-MahmouD-0-0/doctor_App) | Doctor appointments mobile app | Flutter, BLoC, get_it, Dio and Retrofit, freezed, easy_localization |
+| [Masrofy](https://github.com/MohameD-MahmouD-0-0/masrofy) | Personal finance app | Flutter, Firebase Auth, Firestore, BLoC, Riverpod, PDF export |
+| [Movie App](https://github.com/MohameD-MahmouD-0-0/movie1) | Movie browsing app | Flutter, BLoC, Provider, Firebase, Hive |
+| [News App](https://github.com/MohameD-MahmouD-0-0/News_App) | News app | Flutter, Provider, http |
+| [Islamy](https://github.com/MohameD-MahmouD-0-0/Islamy) | Islamic mobile app | Flutter, Provider, http, audioplayers |
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-mahmoud-8183a9252). Open to junior Flutter roles.
+Reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-mahmoud-8183a9252).
