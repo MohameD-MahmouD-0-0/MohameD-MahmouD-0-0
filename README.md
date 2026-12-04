@@ -24,7 +24,7 @@ I build mobile apps with Flutter and Dart. I like clean, layered code: Clean Arc
 
 **Flutter Intern, Ideaspace** (Feb 2026 to May 2026)
 
-**Freelance developer:** Ultra, a warehouse-management app (private client project)
+**Freelance developer:** Ultra, a warehouse-management app for a company (private client project)
 
 ## Education
 
@@ -34,7 +34,7 @@ I build mobile apps with Flutter and Dart. I like clean, layered code: Clean Arc
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| Ultra | Warehouse-management app (freelance, private client project, no public repo) | Details private |
+| Ultra | Warehouse-management app for a company (freelance, private client project, no public repo): stores incoming stock, shows items running low with low-stock alerts, tracks best-selling items, and provides data analysis and reports | Details private |
 | [E-commerce](https://github.com/MohameD-MahmouD-0-0/e-commerce) | E-commerce mobile app | Flutter, BLoC, REST (http), dartz, connectivity_plus |
 | [Doctor App](https://github.com/MohameD-MahmouD-0-0/doctor_App) | Doctor appointments mobile app | Flutter, BLoC, get_it, Dio and Retrofit, freezed, easy_localization |
 | [Masrofy](https://github.com/MohameD-MahmouD-0-0/masrofy) | Personal finance app | Flutter, Firebase Auth, Firestore, BLoC, Riverpod, PDF export |
