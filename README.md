@@ -23,12 +23,6 @@ I build Flutter apps end to end: clean architecture, BLoC/Cubit state management
 - **Architecture:** Clean Architecture
 - **Other:** get_it (dependency injection), freezed and json_serializable, easy_localization
 
-## Experience
-
-**Flutter Intern, Ideaspace** (Feb 2026 to May 2026)
-
-**Freelance developer:** Ultra, a warehouse-management app for a company (private client project)
-
 ## Education
 
 **B.Sc. in Computer Science, Assiut University** (graduated 2024)
