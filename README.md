@@ -4,7 +4,7 @@
 
 Cairo, Egypt
 
-I build Flutter apps end to end: clean architecture, BLoC/Cubit state management, and Firebase or REST APIs behind them. I interned as a Flutter developer at Ideaspace and built Ultra, a freelance warehouse app for a company: it stores incoming stock, shows low-stock items with alerts, surfaces best-selling items, and reports on the data. I have also built e-commerce, doctor-appointment, finance, movie and news apps, and I keep my code layered and readable.
+I build Flutter apps end to end: clean architecture, BLoC/Cubit state management, and Firebase or REST APIs behind them. I have built e-commerce, doctor-appointment, finance, movie and news apps, and I keep my code layered and readable.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Mahmoud-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-mahmoud-8183a9252)
 
