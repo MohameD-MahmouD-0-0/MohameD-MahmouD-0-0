@@ -15,6 +15,7 @@ I build Flutter apps end to end: clean architecture, BLoC/Cubit state management
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?logo=githubactions&logoColor=white)
 
 - **Language and framework:** Dart, Flutter
 - **State management:** BLoC / Cubit, Riverpod, Provider
